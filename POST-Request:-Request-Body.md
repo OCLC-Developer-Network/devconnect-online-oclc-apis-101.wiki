@@ -1,0 +1,1 @@
+## WorldCat Metadata API - validate a bib record
