@@ -14,4 +14,4 @@ Topics 1-4 are covered in these PowerPoint slides (link).
 
 5. Examples & Demos!
     1. [HTTP Basics: OCLC API Explorer](https://github.com/OCLC-Developer-Network/devconnect-online-oclc-apis-101/wiki/HTTP-Basics:-OCLC-API-Explorer)
-    2. [Basic web app that calls the **WorldCat Metadata API**] (https://github.com/OCLC-Developer-Network/devconnect-online-oclc-apis-101/tree/master/tutorial)
+    2. [Basic web app that calls the **WorldCat Metadata API**](https://github.com/OCLC-Developer-Network/devconnect-online-oclc-apis-101/tree/master/tutorial)
