@@ -1,6 +1,6 @@
 ## Examples: [OCLC API Explorer](https://platform.worldcat.org/api-explorer/apis)
 
-1. Simple GET request
+1. GET request
     - WorldCat Search API - keyword search
 2. GET request with user-level authentication
     - WorldCat Metadata API - read a bib record
