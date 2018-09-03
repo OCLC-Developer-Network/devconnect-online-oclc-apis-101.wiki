@@ -1,0 +1,1 @@
+## WorldCat Metadata API - read a bib record
