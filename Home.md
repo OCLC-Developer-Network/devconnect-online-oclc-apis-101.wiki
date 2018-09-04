@@ -11,7 +11,7 @@
     - Patron Data
 4. Understanding HTTP
 
-Topics 1-4 are covered in this slide deck (link).
+Topics 1-4 are covered in [this slide deck](https://github.com/OCLC-Developer-Network/devconnect-online-oclc-apis-101/raw/master/devconnect-online-apis-101.pdf).
 
 5. Examples & Demos!
     - [HTTP Basics: OCLC API Explorer](https://github.com/OCLC-Developer-Network/devconnect-online-oclc-apis-101/wiki/2.-HTTP-Basics)
